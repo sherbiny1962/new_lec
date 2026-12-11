@@ -1,6 +1,8 @@
 int calculate() {
   String f = "";
   int g = 9;
+  double ttt = 5.254;
+  bool fff = true;
   return 6 * 7;
 }
 
