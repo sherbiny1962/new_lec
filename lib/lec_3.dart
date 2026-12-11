@@ -3,6 +3,10 @@ int calculate() {
   int g = 9;
   double ttt = 5.254;
   bool fff = true;
+
+  print(g + ttt);
+  print(fff);
+  
   return 6 * 7;
 }
 
