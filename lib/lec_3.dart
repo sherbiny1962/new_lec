@@ -1,4 +1,6 @@
 int calculate() {
+  String f = "";
+  int g = 9;
   return 6 * 7;
 }
 
